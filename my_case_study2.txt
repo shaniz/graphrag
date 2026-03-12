@@ -1,0 +1,27 @@
+CASE REPORT: INTERNAL INVESTIGATION #2026-A
+SUBJECT: IP Theft of "Project Octopus" Source Code
+
+BACKGROUND:
+On January 12, 2026, the Security Operations Center (SOC) flagged unauthorized data 
+exfiltration from the primary research server. The stolen data contained the 
+blueprints for "Project Octopus."
+
+INVESTIGATION:
+The investigation, led by Senior Security Lead Sarah Chen, identified that 
+an Employee named James Vance had accessed the servers outside of regular 
+working hours. It was discovered that James Vance was following a 
+decommissioned Data Transfer Protocol (Protocol-X) to bypass modern 
+security filters.
+
+RESOLUTION:
+The IP theft case was resolved on February 15, 2026. The resolution involved 
+the legal recovery of the "Project Octopus" source code from a private 
+cloud drive owned by James Vance. Consequently, James Vance was terminated 
+from the company, and the legal team initiated a civil lawsuit for 
+damages. The company has since updated its Security Protocol to prevent 
+the use of Protocol-X.
+
+PARTICIPANTS:
+- Sarah Chen (Investigator)
+- James Vance (Subject)
+- Project Octopus (Stolen Asset)

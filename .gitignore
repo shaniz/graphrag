@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+.idea
+
+Neo4j-6ff7b9c9-Created-2026-03-03.txt
+keys.txt

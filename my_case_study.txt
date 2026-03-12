@@ -1,0 +1,27 @@
+DOCUMENT_ID: CORP-2026-IP-001
+TITLE: Intellectual Property Security Framework and Incident Responses
+
+[SECTION 1: CORE POLICIES]
+All proprietary software developed by the Engineering Division is classified as "Level 5 Assets." 
+According to Global Protocol Alpha, any unauthorized access to Level 5 Assets must be reported to the Security Ops Center (SOC) within 15 minutes. 
+The lead officer for Protocol Alpha is Sarah Chen.
+
+[SECTION 2: CASE STUDY - THE "OCTOPUS" LEAK]
+CASE_ID: CASE-772
+Date: February 14, 2026
+Department: Research & Development
+Description: An external contractor was found attempting to clone the "Project Octopus" repository. 
+Project Octopus contains the source code for our next-gen AI encryption module.
+
+[SECTION 3: HIERARCHICAL RESPONSE LOGS]
+SUB-CASE 772.A (Detection): 
+The anomaly was detected by the 'Sentinel-9' automated monitor. 
+Action Taken: The contractor's credentials were revoked immediately by the IT Systems Team.
+
+SUB-CASE 772.B (Legal Response): 
+General Counsel Mark Stevens initiated a "Cease and Desist" order under the 2024 Trade Secret Act.
+Response Status: Pending litigation.
+
+[SECTION 4: CROSS-REFERENCE PROTOCOLS]
+In instances involving CASE-772, investigators must also follow 'Protocol Beta' for remote device wiping. 
+Protocol Beta requires secondary authorization from the CTO.
